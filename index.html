@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sugandh Agarbatti – Bringing Peace & Fragrance to Every Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="nav-logo-icon">&#10022;</span>
+        Sugandh
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="mobile-menu">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#products" class="mobile-link">Products</a>
+      <a href="#why" class="mobile-link">Why Us</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <!-- Smoke canvas animation -->
+    <canvas class="smoke-canvas" id="smokeCanvas"></canvas>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. 2005 · Handcrafted</p>
+      <h1 class="hero-title">
+        <em>Sugandh</em><br />Agarbatti
+      </h1>
+      <p class="hero-tagline">Bringing Peace &amp; Fragrance<br />to Every Home</p>
+      <a class="btn btn-primary" href="https://wa.me/916355602922?text=Hello%2C%20I%20want%20to%20order%20agarbatti.%20Please%20share%20details." target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.118 1.529 5.845L0 24l6.335-1.51A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.809 9.809 0 01-5.007-1.373l-.36-.214-3.732.889.936-3.618-.235-.372A9.77 9.77 0 012.182 12c0-5.422 4.396-9.818 9.818-9.818 5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+        Order Now on WhatsApp
+      </a>
+    </div>
+
+    <div class="hero-sticks" aria-hidden="true">
+      <div class="stick stick-1"></div>
+      <div class="stick stick-2"></div>
+      <div class="stick stick-3"></div>
+      <div class="stick stick-4"></div>
+      <div class="stick stick-5"></div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>&#10022; Rose</span>
+      <span>&#10022; Sandalwood</span>
+      <span>&#10022; Lavender</span>
+      <span>&#10022; Mogra</span>
+      <span>&#10022; Jasmine</span>
+      <span>&#10022; Chandan</span>
+      <span>&#10022; Rose</span>
+      <span>&#10022; Sandalwood</span>
+      <span>&#10022; Lavender</span>
+      <span>&#10022; Mogra</span>
+      <span>&#10022; Jasmine</span>
+      <span>&#10022; Chandan</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual" aria-hidden="true">
+        <div class="about-frame">
+          <div class="about-sticks-decor">
+            <div class="decor-stick"></div>
+            <div class="decor-stick"></div>
+            <div class="decor-stick"></div>
+          </div>
+          <div class="about-circle"></div>
+          <div class="about-badge">&#10022; Pure &amp; Natural</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">Tradition Woven<br /><em>Into Every Stick</em></h2>
+        <p class="about-body">
+          For over two decades, Sugandh Agarbatti has been crafting incense sticks
+          the old way — by hand, with care, using only the finest natural resins,
+          florals, and aromatic woods sourced from trusted artisans across India.
+        </p>
+        <p class="about-body">
+          Each bundle carries the spirit of generations of craft. We believe that
+          fragrance is not just a scent — it is a feeling, a ritual, a moment of
+          stillness in a busy world. Our agarbattis burn slow and steady,
+          releasing pure, long-lasting aromas that fill every corner of your home.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">20+</span>
+            <span class="stat-label">Years of Craft</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">Fragrances</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Natural</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Our Collection</p>
+        <h2 class="section-title">Signature <em>Fragrances</em></h2>
+        <p class="section-sub">Each variant is a journey of the senses, crafted to elevate your daily rituals.</p>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Rose -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap" style="--hue:#e8a0b0;">
+            <div class="product-img-bg"></div>
+            <div class="product-icon" aria-hidden="true">🌹</div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">Rose</h3>
+            <p class="product-desc">Delicate and romantic, our Rose agarbatti brings the freshness of morning blooms to your sacred space.</p>
+            <a class="btn btn-outline" href="https://wa.me/916355602922?text=Hello%2C%20I%20want%20to%20order%20Rose%20Agarbatti.%20Please%20share%20details." target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Sandalwood -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap" style="--hue:#c4966a;">
+            <div class="product-img-bg"></div>
+            <div class="product-icon" aria-hidden="true">🪵</div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">Sandalwood</h3>
+            <p class="product-desc">Warm, earthy, and grounding — pure Chandan essence that calms the mind and uplifts the spirit.</p>
+            <a class="btn btn-outline" href="https://wa.me/916355602922?text=Hello%2C%20I%20want%20to%20order%20Sandalwood%20Agarbatti.%20Please%20share%20details." target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Lavender -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap" style="--hue:#a89bc2;">
+            <div class="product-img-bg"></div>
+            <div class="product-icon" aria-hidden="true">💜</div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">Lavender</h3>
+            <p class="product-desc">Soothing and serene, perfect for meditation, sleep, and unwinding after a long day.</p>
+            <a class="btn btn-outline" href="https://wa.me/916355602922?text=Hello%2C%20I%20want%20to%20order%20Lavender%20Agarbatti.%20Please%20share%20details." target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Mogra -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap" style="--hue:#f0e0b0;">
+            <div class="product-img-bg"></div>
+            <div class="product-icon" aria-hidden="true">🌸</div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">Mogra</h3>
+            <p class="product-desc">The quintessential Indian floral — sweet, heady Mogra that evokes puja halls and festive evenings.</p>
+            <a class="btn btn-outline" href="https://wa.me/916355602922?text=Hello%2C%20I%20want%20to%20order%20Mogra%20Agarbatti.%20Please%20share%20details." target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Jasmine -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap" style="--hue:#d4e8c0;">
+            <div class="product-img-bg"></div>
+            <div class="product-icon" aria-hidden="true">🌿</div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">Jasmine</h3>
+            <p class="product-desc">Light and ethereal, our Jasmine sticks weave an air of purity and freshness through every room.</p>
+            <a class="btn btn-outline" href="https://wa.me/916355602922?text=Hello%2C%20I%20want%20to%20order%20Jasmine%20Agarbatti.%20Please%20share%20details." target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Chandan Kesar -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap" style="--hue:#e8c070;">
+            <div class="product-img-bg"></div>
+            <div class="product-icon" aria-hidden="true">✨</div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">Chandan Kesar</h3>
+            <p class="product-desc">A royal blend of sandalwood and saffron, rich and luxurious for auspicious occasions and daily prayer.</p>
+            <a class="btn btn-outline" href="https://wa.me/916355602922?text=Hello%2C%20I%20want%20to%20order%20Chandan%20Kesar%20Agarbatti.%20Please%20share%20details." target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why section" id="why">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Why Sugandh</p>
+        <h2 class="section-title">Made with Heart,<br /><em>Burnt with Purpose</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon">🌿</div>
+          <h3>Natural Ingredients</h3>
+          <p>No synthetic chemicals. We use pure florals, resins, charcoal, and aromatic woods — just as nature intended.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">⏳</div>
+          <h3>Long-Lasting Fragrance</h3>
+          <p>Our sticks burn for up to 45 minutes, releasing a steady, lingering aroma that stays long after the flame is out.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">💰</div>
+          <h3>Affordable Pricing</h3>
+          <p>Premium quality doesn't have to be expensive. We keep our prices honest so every home can experience true fragrance.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">🙌</div>
+          <h3>Handmade Quality</h3>
+          <p>Every stick is rolled by skilled artisans using traditional techniques passed down through generations of craft.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL STRIP -->
+  <section class="testimonial-section section">
+    <div class="container">
+      <div class="testimonial-grid">
+        <div class="testimonial-card reveal">
+          <p class="t-text">"The sandalwood agarbatti from Sugandh fills my puja room with the most divine fragrance. I've tried many brands, but nothing compares."</p>
+          <p class="t-author">— Priya Sharma, Ahmedabad</p>
+        </div>
+        <div class="testimonial-card reveal">
+          <p class="t-text">"Ordered the Mogra and Jasmine pack. Absolutely love the long-lasting scent. My entire house smells like a temple!"</p>
+          <p class="t-author">— Ramesh Patel, Vadodara</p>
+        </div>
+        <div class="testimonial-card reveal">
+          <p class="t-text">"Pure, natural, and affordable. Sugandh has become a staple in our home. Highly recommend to everyone."</p>
+          <p class="t-author">— Anita Desai, Surat</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact-inner">
+      <div class="section-header">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Let's Connect<br /><em>Over Fragrance</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <p>Vadodara, Gujarat, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <p>+91 63556 02922</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🕐</span>
+            <div>
+              <strong>Working Hours</strong>
+              <p>Mon – Sat, 9 AM – 7 PM</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-cta reveal">
+          <div class="cta-box">
+            <div class="cta-ornament" aria-hidden="true">&#10022;</div>
+            <h3>Ready to order?</h3>
+            <p>Tap below to chat with us directly on WhatsApp. We'll help you pick the perfect fragrance.</p>
+            <a class="btn btn-primary btn-large" href="https://wa.me/916355602922?text=Hello%2C%20I%20want%20to%20order%20agarbatti.%20Please%20share%20details." target="_blank" rel="noopener">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.118 1.529 5.845L0 24l6.335-1.51A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.809 9.809 0 01-5.007-1.373l-.36-.214-3.732.889.936-3.618-.235-.372A9.77 9.77 0 012.182 12c0-5.422 4.396-9.818 9.818-9.818 5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">&#10022; Sugandh</span>
+        <p>Bringing Peace &amp; Fragrance to Every Home.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram" class="social-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook" class="social-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://wa.me/916355602922" aria-label="WhatsApp" class="social-link" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.118 1.529 5.845L0 24l6.335-1.51A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.809 9.809 0 01-5.007-1.373l-.36-.214-3.732.889.936-3.618-.235-.372A9.77 9.77 0 012.182 12c0-5.422 4.396-9.818 9.818-9.818 5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Sugandh Agarbatti. All rights reserved. Made with &#10084; in Gujarat, India.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a class="float-wa" href="https://wa.me/916355602922?text=Hello%2C%20I%20want%20to%20order%20agarbatti.%20Please%20share%20details." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.118 1.529 5.845L0 24l6.335-1.51A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.809 9.809 0 01-5.007-1.373l-.36-.214-3.732.889.936-3.618-.235-.372A9.77 9.77 0 012.182 12c0-5.422 4.396-9.818 9.818-9.818 5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+    <span class="float-wa-pulse"></span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
